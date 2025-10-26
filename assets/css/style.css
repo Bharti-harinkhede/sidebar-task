@@ -1,0 +1,66 @@
+body{
+    background-color:  #ededee;
+}
+
+.section{
+    height: 90vh;
+    width: 90%;
+    border-radius: 5px;
+    background-color: #fff;
+    margin: 25 auto;
+}
+.sidebarbtn{
+    cursor: pointer;
+    position: fixed;
+    top:15px;
+    left:15px;
+    transition: all .3s linear;
+}
+.sidebar{
+    top:0;
+    left: -150%;
+    position: fixed;
+    height: 100vh;
+    width: 300px;
+    background-color: #000;
+}
+.sidebar.active{
+    left: 0;
+}
+.closeicon{
+    right: 10px;
+    color: #fff;
+    cursor: pointer;
+    position: absolute;
+    transition: all .3s linear;
+}
+
+.closeicon:is(:hover, :focus,:active){
+
+    transform: rotate(360deg);
+}
+
+.backdrop{
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(000, .4);
+    height: 100vh;
+    width: 100%;
+    display: none;
+    animation: adds .3s linear;
+}
+
+.backdrop.active{
+    display: block;
+}
+
+
+@keyframes adds {
+   0%{
+    opacity: 0;
+   } 
+   100%{
+    opacity: 1;
+   }
+}
